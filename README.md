@@ -41,3 +41,10 @@
 - **UI Scenarios (`PW-UI-01` – `PW-UI-05`):** Login (`[DataRow]`), Keyword Search (`[DataRow]`), Add to Wishlist (`Filter` + `StorageStateAsync`), End-to-End Checkout & My Orders (`StorageStateAsync`), Admin Route Security (`ToHaveURLAsync`).
 - **API Tests (`PW-API-01` – `PW-API-05`):** Auth login (`200`/`401`), Product list validation, Admin endpoint RBAC (`403`/`401`), Cart CRUD, Invalid cart quantity (`0` and `-1` -> `400`).
 - **Hybrid Test (`PW-HYB-01`):** Create product via API (admin) -> verify search & price in UI (customer) -> delete product via API.
+
+---
+
+Developed as part of a course for [Dalil Information Technology](https://www.linkedin.com/company/dalil-information-technology-jo).
+
+<img width="1128" height="191" alt="image" src="https://github.com/user-attachments/assets/0e1b05a0-3036-422a-9669-48575e4fb930" />
+
