@@ -1,0 +1,610 @@
+﻿<html xmlns:tp="http://schemas.datacontract.org/2004/07/Microsoft.VisualStudio.TestPlatform.Extensions.HtmlLogger.ObjectModel" xmlns:a="http://schemas.microsoft.com/2003/10/Serialization/Arrays" xmlns:msxsl="urn:schemas-microsoft-com:xslt">
+  <body>
+    <h1>Test run details</h1>
+    <div class="summary">
+      <div class="block"><span>Total tests</span><div class="total-tests">16</div><br></div>
+      <div class="block"><span>Passed  : </span><span class="passedTests">0</span><br><span>Failed  : </span><span class="failedTests">16</span><br><span>Skipped : </span><span class="skippedTests">0</span><br></div>
+      <div class="block"><span>Pass percentage</span><div class="pass-percentage">0 %</div><br></div>
+      <div class="block"><span>Run duration</span><div class="test-run-time">21s 547ms</div><br></div><br></div>
+    <h2>Failed Results</h2><details open=""><summary>C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\bin\Debug\net8.0\EduShopPlaywrightTests.dll</summary><div class="inner-row" Id="961436579-failedResult">
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.HybridTests.PW_HYB_01_ApiCreateProductUiSearchApiDelete​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.CheckoutUiTests.PW_UI_04_PlaceOrderEndToEnd​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_01_LoginWithValidAndWrongCredentials​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_02_GetProductList​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.SecurityUiTests.PW_UI_05_CustomerCannotAccessAdmin​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_03_AdminOnlyEndpointAuthorization​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.WishlistUiTests.PW_UI_03_AddProductToWishlist​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_04_AddReadAndRemoveCartItem​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_05_AddToCartWithInvalidQuantity​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_05_AddToCartWithInvalidQuantity​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+      </div></details><h2>All Results</h2><details><summary>C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\bin\Debug\net8.0\EduShopPlaywrightTests.dll</summary><div class="inner-row" Id="961436579">
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.HybridTests.PW_HYB_01_ApiCreateProductUiSearchApiDelete​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.CheckoutUiTests.PW_UI_04_PlaceOrderEndToEnd​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_01_LoginWithValidAndWrongCredentials​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_02_GetProductList​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.SecurityUiTests.PW_UI_05_CustomerCannotAccessAdmin​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_03_AdminOnlyEndpointAuthorization​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.AccountUiTests.PW_UI_01_LoginDataDriven​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.WishlistUiTests.PW_UI_03_AddProductToWishlist​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ProductUiTests.PW_UI_02_SearchByKeyword​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_04_AddReadAndRemoveCartItem​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_05_AddToCartWithInvalidQuantity​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+        <div class="leaf-division">
+          <div><span class="fail">✘</span><span> EduShopPlaywrightTests.Tests.ApiTests.PW_API_05_AddToCartWithInvalidQuantity​</span><div class="duration"><span></span><br></div>
+          </div>
+          <div class="error-info">
+    Error: <span class="error-message"><pre>Assembly Initialization method EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync threw exception. System.TimeoutException: Timeout 10000ms exceeded.
+Call log:
+  -   - waiting for Locator("nav a.dropdown-toggle") to be visible. Aborting test execution.</pre></span><br>
+    Stack trace: <span class="error-stack-trace"><pre>    at Microsoft.Playwright.Transport.Connection.InnerSendMessageToServerAsync[T](ChannelOwner object, String method, Dictionary`2 dictionary, Boolean keepNulls) in /_/src/Playwright/Transport/Connection.cs:line 206
+   at Microsoft.Playwright.Transport.Connection.WrapApiCallAsync[T](Func`1 action, Boolean isInternal) in /_/src/Playwright/Transport/Connection.cs:line 535
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 107
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.SaveUiSessionAsync(IBrowser browser, String email, String password, String outputPath) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 109
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 72
+   at EduShopPlaywrightTests.Helpers.AuthStateSetup.EnsureAuthStatesAsync(IPlaywright playwright, IBrowser browser) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AuthStateSetup.cs:line 85
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+   at EduShopPlaywrightTests.Helpers.AssemblyHooks.AssemblyInitializeAsync(TestContext _) in C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\Helpers\AssemblyHooks.cs:line 13
+</pre></span><br></div>
+        </div>
+      </div></details><div>
+      <h2>Informational messages</h2><span>Test Parallelization enabled for C:\Users\PC\Documents\Dalil\FinalProject\Dalil-Final-Project-Playwright-Testing\EduShopPlaywrightTests\EduShopPlaywrightTests\bin\Debug\net8.0\EduShopPlaywrightTests.dll (Workers: 4, Scope: ClassLevel)</span><br></div>
+  </body>
+  <style>
+        body { font-family: Calibri, Verdana, Arial, sans-serif; background-color: White; color: Black; }
+        h2 {
+        margin-top: 15px;
+        margin-bottom:10px;
+        }
+        pre {
+        white-space: pre-wrap;
+        }
+        .summary {font-family:monospace;
+        display: -webkit-flex; /* Safari */
+        -webkit-flex-wrap: wrap; /* Safari 6.1+ */
+        display: flex;
+        flex-wrap: wrap;
+        }
+        .row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#d7e9fa;
+        }
+        .list-row {
+        border: 2px solid #ffffff;
+        width:100%;
+        cursor:pointer;
+        background-color:#ffffff;
+        }
+        .inner-row{
+        border: 2px solid #ffffff;
+        padding-left:1%;
+        margin-left:1%;
+        background-color:#ffffff;
+        }
+        .block{
+        width : 150px;
+        }
+        .leaf-division{
+        border: 2px solid #ffffff;
+        background-color:#e6eff7;
+        }
+        .pass { color: #0c0; }
+        .fail { color: #c00; }
+        .error-message { color : brown; }
+        .error-stack-trace { color: brown; }
+        .duration {float:right;padding-right:1%;}
+        .total-tests { font-size : 30px}
+        .test-run-time { font-size : 30px}
+        .pass-percentage { font-size : 30px}
+        .error-info{
+        margin-left:16px;
+        }
+      </style>
+</html>

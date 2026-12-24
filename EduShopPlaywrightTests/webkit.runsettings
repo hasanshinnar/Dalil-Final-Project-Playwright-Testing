@@ -1,0 +1,8 @@
+<RunSettings>
+  <Playwright>
+    <BrowserName>webkit</BrowserName>
+    <LaunchOptions>
+      <Headless>true</Headless>
+    </LaunchOptions>
+  </Playwright>
+</RunSettings>
